@@ -1,0 +1,51 @@
+/* Basic styling for the entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+
+/* Container for the form */
+.container {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    width: 600px;
+    margin: 0 auto; /* Center the container */
+}
+
+/* Header styling */
+h2 {
+    color: #333333;
+}
+
+p {
+    color: #666666;
+}
+
+h3 {
+    color: #000000;
+    border-bottom: 1px solid #000000;
+}
+
+/* Styling for all input and textarea elements */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+textarea,
+select {
+    width: 98%;
+    padding: 5px;
+    border: 1px solid #999999;
+}
+
+/* Styling for the submit button */
+button {
+    width: 98%;
+    padding: 10px;
+    background-color: #008cba; /* A basic blue color */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
