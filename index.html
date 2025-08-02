@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration for Placements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2 align="center">Student Registration for Placements</h2>
+        <p align="center">Please fill out this form to register for placement opportunities.</p>
+
+        <form action="#" method="POST">
+
+            <h3>Personal Information</h3>
+            <p>
+                <label for="student-name">Full Name</label><br>
+                <input type="text" id="student-name" name="student-name" required><br>
+            </p>
+            
+            <p>
+                <label for="contact">Contact Number</label><br>
+                <input type="number" id="student-contact" name="student-contact" required><br>
+            </p>
+            
+            <p>
+                <label for="student-email">Email ID</label><br>
+                <input type="email" id="student-email" name="student-email" required><br>
+            </p>
+
+            <p>
+                <label for="student-alt-contact">Alternate Contact Number</label><br>
+                <input type="number" id="student-alt-contact" name="student-alt-contact"><br>
+                </p>
+
+            <p>
+                <label for="student-alt-email">Alternate Email ID</label><br>
+                <input type="email" id="student-alt-email" name="student-alt-email"><br>
+            </p>
+            
+            <p>
+                <label for="student-address">Address</label><br>
+                <textarea id="student-address" name="student-address" rows="3" required></textarea><br>
+            </p>
+
+            <h3>Academic Information</h3>
+            <p>
+                <label for="student-dept">Department</label><br>
+                <input type="text" id="student-dept" name="student-dept" required><br>
+            </p>
+
+            <p>
+                <label for="student-year">Year of Study</label><br>
+                <select id="student-year" name="student-year" required>
+                    <option value="" selected>Select Year</option>
+                    <option value="1st">1st Year</option>
+                    <option value="2nd">2nd Year</option>
+                    <option value="3rd">3rd Year</option>
+                    <option value="4th">4th Year</option>
+                </select><br>
+            </p>
+            
+            <p>
+                <label for="current-cgpa">Current CGPA</label><br>
+                <input type="number" id="current-cgpa" name="current-cgpa" step="0.01" min="0" max="10" required><br>
+            </p>
+            
+            <p>
+                <label for="arrears-history">History of Arrears</label><br>
+                <input type="text" id="arrears-history" name="arrears-history"><br>
+            </p>
+
+            <p>
+                <label for="10th-percentage">10th Percentage</label><br>
+                <input type="number" id="10th-percentage" name="10th-percentage" step="0.01" min="0" max="100" required><br>
+            </p>
+            
+            <p>
+                <label for="12th-percentage">12th Percentage</label><br>
+                <input type="number" id="12th-percentage" name="12th-percentage" step="0.01" min="0" max="100" required><br>
+            </p>
+
+            <p>
+                <label for="10th-marks">10th marks</label><br>
+                <input type="number" id="10th-marks" name="10th-percentage" min="0" max="500" required><br>
+            </p>
+            
+            <p>
+                <label for="12th marks">12th marks</label><br>
+                <input type="number" id="12th-marks" name="12th-marks" min="0" max="600" required><br>
+            </p>
+
+            <p>
+                <label for="board-type">Board type</label><br>
+                <select id="board-type" name="board-type" required>
+                    
+                    <option value="CBSE">CBSE</option>
+                    <option value="State Board">State Board</option>
+                    <option value="Other">Other</option>
+                </select><br>
+            </p>
+
+            <h3>Skills and Preferences</h3>
+            <p>
+                <label for="placement-interest">Interests for Placement</label><br>
+                <textarea id="placement-interest" name="placement-interest" rows="3" required></textarea><br>
+            </p>
+
+            <p>
+                <label for="programming-skills">Programming Skills</label><br>
+                <textarea id="programming-skills" name="programming-skills" rows="3" required></textarea><br>
+            </p>
+
+            <p>
+                <label for="core-skills">Core Skills</label><br>
+                <textarea id="core-skills" name="core-skills" rows="3"></textarea><br>
+            </p>
+
+            <p>
+                <label>Preferred Field</label><br>
+                <input type="radio" id="core-preferred" name="field-preference" value="Core" required>
+                <label for="core-preferred">Core</label>
+                <input type="radio" id="it-preferred" name="field-preference" value="IT" required>
+                <label for="it-preferred">IT</label>
+                <input type="radio" id="both-preferred" name="field-preference" value="Both" required>
+                <label for="both-preferred">Both</label>
+            </p>
+
+            <p>
+                <button type="submit">Submit Registration</button>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>
